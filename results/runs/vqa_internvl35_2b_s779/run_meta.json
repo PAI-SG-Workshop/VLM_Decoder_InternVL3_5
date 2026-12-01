@@ -1,0 +1,18 @@
+{
+ "name": "vqa_internvl35_2b_s779",
+ "model": "OpenGVLab/InternVL3_5-2B-HF",
+ "revision": "3f301ffcf3dcbb47893afae6650ea3e78d96fb6d",
+ "mode": "lora",
+ "seed": 779,
+ "lr": 0.0002,
+ "eff_batch": 8,
+ "micro": 1,
+ "accum": 8,
+ "steps": 3000,
+ "short": 1000,
+ "gc": true,
+ "trainable_params": 17432576,
+ "dtypes": [
+  "torch.float32"
+ ]
+}
